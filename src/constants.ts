@@ -16,9 +16,11 @@ export const SIGNER_NAMES = [
  * Replace with real titles. Order controls dropdown order.
  */
 export const POSITIONS = [
-  'Director',
   'Manager',
-  'Marketing Supervisor',
+  'Marketing',
+  'IT Web Developer',
+  'IT Support',
+  'Key Account Manager',
 ] as const
 
 export type SignerName = (typeof SIGNER_NAMES)[number]
